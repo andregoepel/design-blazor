@@ -8,7 +8,11 @@ namespace AndreGoepel.Design.Blazor.Tests.Components;
 
 public class ToggleFieldTests : BunitContext
 {
-    public ToggleFieldTests() => Services.AddRadzenComponents();
+    public ToggleFieldTests()
+    {
+        Services.AddRadzenComponents();
+        JSInterop.SetupVoid("Radzen.linkLabel", _ => true);
+    }
 
     [Fact]
     public void Render_Default_RendersACheckbox()
