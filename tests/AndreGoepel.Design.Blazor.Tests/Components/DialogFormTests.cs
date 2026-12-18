@@ -44,9 +44,8 @@ public class DialogFormTests : DesignBlazorTestContext
     {
         var cut = RenderForm(new Model(), p => p.Add(c => c.SubmitText, "Create customer"));
 
-        Assert.Contains(
-            cut.FindAll(".ag-card-actions button"),
-            b => b.TextContent.Contains("Create customer")
+        Assert.Contains(cut.FindAll(".ag-card-actions button"), b =>
+            b.TextContent.Contains("Create customer")
         );
     }
 
@@ -73,9 +72,8 @@ public class DialogFormTests : DesignBlazorTestContext
     [Fact]
     public void Render_WhenBusy_SubmitShowsBusyText()
     {
-        var cut = RenderForm(
-            new Model(),
-            p => p.Add(c => c.IsBusy, true).Add(c => c.BusyText, "Saving…")
+        var cut = RenderForm(new Model(), p =>
+            p.Add(c => c.IsBusy, true).Add(c => c.BusyText, "Saving…")
         );
 
         Assert.Contains("Saving…", cut.Markup);
@@ -115,9 +113,8 @@ public class DialogFormTests : DesignBlazorTestContext
     {
         var model = new Model { Name = "Ada" };
         Model? received = null;
-        var cut = RenderForm(
-            model,
-            p => p.Add(c => c.Submit, EventCallback.Factory.Create<Model>(this, m => received = m))
+        var cut = RenderForm(model, p =>
+            p.Add(c => c.Submit, EventCallback.Factory.Create<Model>(this, m => received = m))
         );
 
         cut.Find("form").Submit();
@@ -162,9 +159,8 @@ public class DialogFormTests : DesignBlazorTestContext
         // Arrange
         RegisterMockDialog();
         var cancelled = false;
-        var cut = RenderForm(
-            new Model(),
-            p => p.Add(c => c.Cancel, EventCallback.Factory.Create(this, () => cancelled = true))
+        var cut = RenderForm(new Model(), p =>
+            p.Add(c => c.Cancel, EventCallback.Factory.Create(this, () => cancelled = true))
         );
         var dialogService = Services.GetRequiredService<DialogService>();
 

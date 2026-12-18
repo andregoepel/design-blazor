@@ -97,9 +97,8 @@ public class LanguageSwitcherTests : DesignBlazorTestContext
 
         // A rooted "/ag-culture" would bypass <base href> and 404 for an app
         // hosted under a sub-path.
-        Assert.All(
-            cut.FindAll(".ag-lang-toggle a"),
-            a => Assert.StartsWith("ag-culture?", a.GetAttribute("href")!)
+        Assert.All(cut.FindAll(".ag-lang-toggle a"), a =>
+            Assert.StartsWith("ag-culture?", a.GetAttribute("href")!)
         );
     }
 
@@ -112,9 +111,8 @@ public class LanguageSwitcherTests : DesignBlazorTestContext
 
         var cut = Render<LanguageSwitcher>();
 
-        Assert.All(
-            cut.FindAll(".ag-lang-toggle a"),
-            a => Assert.Equal("false", a.GetAttribute("data-enhance-nav"))
+        Assert.All(cut.FindAll(".ag-lang-toggle a"), a =>
+            Assert.Equal("false", a.GetAttribute("data-enhance-nav"))
         );
     }
 
