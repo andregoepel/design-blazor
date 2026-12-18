@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Localization;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
+using Microsoft.Net.Http.Headers;
 
 namespace AndreGoepel.Design.Blazor.Tests;
 
@@ -59,6 +60,8 @@ public class ApplicationBuilderExtensionsTests
         var http = await SetCultureAsync("de");
 
         Assert.Equal("de", CookieCulture(http));
+        var cookie = SetCookieHeaderValue.Parse(Assert.Single(http.Response.Headers.SetCookie)!);
+        Assert.True(cookie.Secure);
     }
 
     [Fact]

@@ -61,7 +61,7 @@ public static class ApplicationBuilderExtensions
                 Path = "/",
                 Expires = DateTimeOffset.UtcNow.AddYears(1),
                 SameSite = SameSiteMode.Lax,
-                Secure = http.Request.IsHttps,
+                Secure = true,
                 HttpOnly = true,
                 // Exempt from cookie-consent policy: without it the preference
                 // cannot be stored, so the switcher would appear to do nothing.
