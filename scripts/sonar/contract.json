@@ -3,6 +3,7 @@
   "serverVersion": "26.12.0.136340",
   "centralServerId": "AA2DD71C-AaFDycIuQLOXJXX6YWNZ",
   "gate": "Design Blazor Library 1.0.0",
+  "excludeSampleAndScriptCoverage": true,
   "solution": "AndreGoepel.Design.Blazor.slnx",
   "tests": {
     "AndreGoepel.Design.Blazor.Tests": 249

@@ -55,7 +55,11 @@ def main() -> None:
         weight = int(re.search(r"font-weight:\s*(\d+)", body).group(1))
         style = re.search(r"font-style:\s*(\w+)", body).group(1)
         url = re.search(r"url\((https://[^)]+\.woff2)\)", body).group(1)
-        urange = re.search(r"unicode-range:\s*([^;]+);", body).group(1).strip()
+        _, property_name, value = body.partition("unicode-range:")
+        urange, terminator, _ = value.partition(";")
+        if not (property_name and terminator and urange.strip()):
+            raise ValueError(f"Missing unicode-range for {(fam, subset)}")
+        urange = urange.strip()
         e = faces.setdefault((fam, subset), {"url": url, "style": style, "weights": [], "unicode": urange})
         e["weights"].append(weight)
         assert e["url"] == url, f"weight variants disagree on url for {(fam, subset)}"

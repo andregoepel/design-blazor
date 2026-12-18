@@ -39,6 +39,6 @@ public class DesignBlazorHeadTests : BunitContext
         );
 
         // Assert
-        Assert.Equal("_content/MyApp/app.css", cut.FindAll("link").Last().GetAttribute("href"));
+        Assert.Equal("_content/MyApp/app.css", cut.FindAll("link")[^1].GetAttribute("href"));
     }
 }

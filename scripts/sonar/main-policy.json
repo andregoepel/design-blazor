@@ -6,7 +6,7 @@
   "sonarUrl": "https://sonar.andregoepel.dev/",
   "project": "design-blazor",
   "serverId": "AA2DD71C-AaFDycIuQLOXJXX6YWNZ",
-  "toolRevision": "2064e0678ec1a956cf52618797feb5ec1428d689",
+  "toolRevision": "b7c5d9b9eb2116994b802feda4ac821458c4c00e",
   "baselineAnalysisId": null,
   "maximumRunAgeMinutes": 120,
   "evidenceLifetimeMinutes": 60,
