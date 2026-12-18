@@ -35,6 +35,9 @@ jobs:
       - name: Build
         run: dotnet build --no-restore -c Release
 
+      - name: Test
+        run: dotnet test --no-build -c Release
+
       # Fail the build on any known-vulnerable package (direct or transitive).
       - name: Vulnerability scan
         run: |
