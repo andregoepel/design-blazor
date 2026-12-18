@@ -94,9 +94,8 @@ public class ApplicationBuilderExtensionsTests
     [Fact]
     public async Task SetCulture_WithConfiguredCultures_AcceptsThem()
     {
-        var http = await SetCultureAsync(
-            "fr",
-            configure: o => o.SupportedCultures = ["en", "de", "fr"]
+        var http = await SetCultureAsync("fr", configure: o =>
+            o.SupportedCultures = ["en", "de", "fr"]
         );
 
         Assert.Equal("fr", CookieCulture(http));

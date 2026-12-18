@@ -30,9 +30,8 @@ public class NoLocalizationRegisteredTests : BunitContext
     {
         var cut = Render<CardForm<Model>>(parameters => parameters.Add(p => p.Data, new Model()));
 
-        Assert.Contains(
-            cut.FindAll(".ag-card-actions button"),
-            b => b.TextContent.Contains("Save changes")
+        Assert.Contains(cut.FindAll(".ag-card-actions button"), b =>
+            b.TextContent.Contains("Save changes")
         );
     }
 

@@ -43,9 +43,8 @@ public class CardFormTests : DesignBlazorTestContext
     {
         var cut = RenderForm(new Model(), p => p.Add(c => c.SubmitText, "Create user"));
 
-        Assert.Contains(
-            cut.FindAll(".ag-card-actions button"),
-            b => b.TextContent.Contains("Create user")
+        Assert.Contains(cut.FindAll(".ag-card-actions button"), b =>
+            b.TextContent.Contains("Create user")
         );
     }
 
@@ -60,9 +59,8 @@ public class CardFormTests : DesignBlazorTestContext
     [Fact]
     public void Render_WithCancel_ShowsCancelButton()
     {
-        var cut = RenderForm(
-            new Model(),
-            p => p.Add(c => c.Cancel, EventCallback.Factory.Create(this, () => { }))
+        var cut = RenderForm(new Model(), p =>
+            p.Add(c => c.Cancel, EventCallback.Factory.Create(this, () => { }))
         );
 
         var buttons = cut.FindAll(".ag-card-actions button");
@@ -81,9 +79,8 @@ public class CardFormTests : DesignBlazorTestContext
     [Fact]
     public void Render_WhenBusy_SubmitShowsBusyText()
     {
-        var cut = RenderForm(
-            new Model(),
-            p => p.Add(c => c.IsBusy, true).Add(c => c.BusyText, "Saving…")
+        var cut = RenderForm(new Model(), p =>
+            p.Add(c => c.IsBusy, true).Add(c => c.BusyText, "Saving…")
         );
 
         Assert.Contains("Saving…", cut.Markup);
@@ -94,9 +91,8 @@ public class CardFormTests : DesignBlazorTestContext
     {
         using var _ = new CultureScope("de");
 
-        var cut = RenderForm(
-            new Model(),
-            p => p.Add(c => c.Cancel, EventCallback.Factory.Create(this, () => { }))
+        var cut = RenderForm(new Model(), p =>
+            p.Add(c => c.Cancel, EventCallback.Factory.Create(this, () => { }))
         );
 
         var buttons = cut.FindAll(".ag-card-actions button");
@@ -151,9 +147,8 @@ public class CardFormTests : DesignBlazorTestContext
     {
         var model = new Model { Name = "Ada" };
         Model? received = null;
-        var cut = RenderForm(
-            model,
-            p => p.Add(c => c.Submit, EventCallback.Factory.Create<Model>(this, m => received = m))
+        var cut = RenderForm(model, p =>
+            p.Add(c => c.Submit, EventCallback.Factory.Create<Model>(this, m => received = m))
         );
 
         cut.Find("form").Submit();

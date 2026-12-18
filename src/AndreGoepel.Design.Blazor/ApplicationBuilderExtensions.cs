@@ -48,10 +48,9 @@ public static class ApplicationBuilderExtensions
         // Never echo an arbitrary culture into the cookie: an unsupported value
         // would make RequestLocalizationMiddleware fall back on every later
         // request, leaving a cookie that quietly does nothing.
-        var culture =
-            design.SupportedCultures.FirstOrDefault(supported =>
-                string.Equals(supported, c, StringComparison.OrdinalIgnoreCase)
-            ) ?? design.DefaultCulture;
+        var culture = design.SupportedCultures.FirstOrDefault(supported =>
+            string.Equals(supported, c, StringComparison.OrdinalIgnoreCase)
+        ) ?? design.DefaultCulture;
 
         http.Response.Cookies.Append(
             CookieRequestCultureProvider.DefaultCookieName,
