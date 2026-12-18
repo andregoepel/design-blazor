@@ -50,20 +50,45 @@ public class NotifyExtensionsTests
         Assert.Equal("Pick a category first.", message.Detail);
     }
 
-    [Theory]
-    [MemberData(nameof(TitleOnlyCalls))]
-    public void TitleOnlyOverload_OmitsDetail(Action<NotificationService> call)
+    [Fact]
+    public void Success_WithTitleOnly_OmitsDetail()
     {
+        // Arrange
         var notifications = new NotificationService();
 
         // Act
-        call(notifications);
+        notifications.Success("Saved");
 
         // Assert
         var message = Assert.Single(notifications.Messages);
         Assert.True(string.IsNullOrEmpty(message.Detail));
     }
 
-    public static TheoryData<Action<NotificationService>> TitleOnlyCalls =>
-        new() { n => n.Success("Saved"), n => n.Error("Failed"), n => n.Warning("Careful") };
+    [Fact]
+    public void Error_WithTitleOnly_OmitsDetail()
+    {
+        // Arrange
+        var notifications = new NotificationService();
+
+        // Act
+        notifications.Error("Failed");
+
+        // Assert
+        var message = Assert.Single(notifications.Messages);
+        Assert.True(string.IsNullOrEmpty(message.Detail));
+    }
+
+    [Fact]
+    public void Warning_WithTitleOnly_OmitsDetail()
+    {
+        // Arrange
+        var notifications = new NotificationService();
+
+        // Act
+        notifications.Warning("Careful");
+
+        // Assert
+        var message = Assert.Single(notifications.Messages);
+        Assert.True(string.IsNullOrEmpty(message.Detail));
+    }
 }
