@@ -4,11 +4,11 @@
   </PropertyGroup>
 
   <ItemGroup Label="UI">
-    <PackageVersion Include="Radzen.Blazor" Version="13.8.0" />
+    <PackageVersion Include="Radzen.Blazor" Version="13.8.1" />
   </ItemGroup>
 
   <ItemGroup Label="Testing">
-    <PackageVersion Include="AndreGoepel.Testing.Bunit" Version="2.0.0" />
+    <PackageVersion Include="AndreGoepel.Testing.Bunit" Version="2.0.1" />
     <PackageVersion Include="bunit" Version="2.15.2" />
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />

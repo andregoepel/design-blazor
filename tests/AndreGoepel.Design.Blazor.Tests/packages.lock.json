@@ -4,9 +4,9 @@
     "net11.0": {
       "AndreGoepel.Testing.Bunit": {
         "type": "Direct",
-        "requested": "[2.0.0, )",
-        "resolved": "2.0.0",
-        "contentHash": "FSO6mZzkmJTpVquUk2q8WzvcaeTZ2Fh2GWoXeU6I0e++QvC8dY7gR3DlGYUTb0TLubo+f6Kqdum24WwGDgz29w==",
+        "requested": "[2.0.1, )",
+        "resolved": "2.0.1",
+        "contentHash": "cS9QmTq2uukvGOo7RWESgT0P8nkK3pAZ0iQsb94qyce5EI+ZaGfg7yTny1OgEZWBdOkRV1Rzk+PL4HBC3OrXvA==",
         "dependencies": {
           "AngleSharp": "1.11.1",
           "bunit": "2.15.2"
