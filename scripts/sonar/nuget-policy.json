@@ -1,0 +1,13 @@
+{
+  "workflowId": 461231514,
+  "workflowSha256": "72f795997c21fd8306bfcc6f95a0e731fa9509fb1a893e722779274d4a8f4fe8",
+  "maximumAgeMinutes": 120,
+  "jobs": {
+    "prepare": [
+      "Verify tag push",
+      "Prepare NuGet batch",
+      "Publish package batch",
+      "Publish origin"
+    ]
+  }
+}
