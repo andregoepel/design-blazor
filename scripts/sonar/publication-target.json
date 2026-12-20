@@ -1,0 +1,6 @@
+{
+  "repository": "andregoepel/design-blazor",
+  "readinessWorkflowId": 459290954,
+  "packages": ["AndreGoepel.Design.Blazor"],
+  "verifierRevision": "b7c5d9b9eb2116994b802feda4ac821458c4c00e"
+}
