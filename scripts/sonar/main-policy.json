@@ -192,7 +192,7 @@
     {
       "id": 308711322,
       "path": ".github/workflows/ci.yml",
-      "fileSha256": "4f434d1bc264d00383d6cf65167890f3791e7e17d8b79974db70fde8e3f22d6c",
+      "fileSha256": "bf1adc037b95f1505927dc3f29bf3fec6bbcd0fb79e28753c5a02ef10b5a07ef",
       "sharedPath": "",
       "sharedSha": "",
       "jobs": {
