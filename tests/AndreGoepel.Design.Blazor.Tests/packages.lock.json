@@ -4,11 +4,11 @@
     "net11.0": {
       "AndreGoepel.Testing.Bunit": {
         "type": "Direct",
-        "requested": "[2.0.1, )",
-        "resolved": "2.0.1",
-        "contentHash": "cS9QmTq2uukvGOo7RWESgT0P8nkK3pAZ0iQsb94qyce5EI+ZaGfg7yTny1OgEZWBdOkRV1Rzk+PL4HBC3OrXvA==",
+        "requested": "[2.0.3, )",
+        "resolved": "2.0.3",
+        "contentHash": "6q3XdJaQXyhh/Vwl0KudOxDbPb82ZXHIC7Z2C9bSe96hb1+U2SqFLFhU0QMZA8I+fkNDTBmt+iK+wQZql5OTSQ==",
         "dependencies": {
-          "AngleSharp": "1.11.1",
+          "AngleSharp": "1.11.4",
           "bunit": "2.15.2"
         }
       },
@@ -67,8 +67,8 @@
       },
       "AngleSharp": {
         "type": "Transitive",
-        "resolved": "1.11.1",
-        "contentHash": "BskcFc5NYE33WUoUQyL3xOimeaWRlkV7pSdEfgVal20l9qoS/L1dwDBxug9nGVzWk7FF68HPtHWD6XgjrK1x3w=="
+        "resolved": "1.11.4",
+        "contentHash": "LYU+UxlKjeKNflWAum3Of3gyhvv5hZW8oXftKZhMlriHQ++7iqBS9vJx3rCVfayJWSyXPc3TqJYT0x79zPdT1w=="
       },
       "AngleSharp.Css": {
         "type": "Transitive",
@@ -268,14 +268,14 @@
       "andregoepel.design.blazor": {
         "type": "Project",
         "dependencies": {
-          "Radzen.Blazor": "[13.8.1, )"
+          "Radzen.Blazor": "[13.8.2, )"
         }
       },
       "Radzen.Blazor": {
         "type": "CentralTransitive",
-        "requested": "[13.8.1, )",
-        "resolved": "13.8.1",
-        "contentHash": "BlzL7qGRCovLN2qLRd2HKkjQaeIYAznzup/0NV1cjzBCg5+ooGkTJ2aVq9Om1egjkVDj59P1PXS1oc9raDMj1A==",
+        "requested": "[13.8.2, )",
+        "resolved": "13.8.2",
+        "contentHash": "OSrHa9hkcljNwM5RNblgMlrlxadSvW4MocwB1agp/ofnO4Sap9BPsHbsGImeynigXrm05w7aKU6LbwTBQ8gdzA==",
         "dependencies": {
           "Microsoft.Extensions.AI": "10.11.1"
         }
