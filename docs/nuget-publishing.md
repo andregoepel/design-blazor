@@ -13,6 +13,11 @@
 The evidence receipt expires 60 minutes after the Sonar run. Approve both steps within that time.
 A failed attempt needs a new `main` commit and a new tag; never rerun an uncertain upload.
 
+## Versions without a package
+
+- `v2.0.2` (2026-12-26): the evidence receipt expired before `nuget-publish` was approved. Nothing was
+  uploaded; `v2.0.3` contains the same changes.
+
 ## Required configuration
 
 - Environments `sonar-nuget-prepare` (tag `v*` only) and `nuget-publish` (branch `main` only), both
